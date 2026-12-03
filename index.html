@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3f6">
+  <meta name="description" content="A growing collection of images shared by our audience. One photograph, an optional sentence, a collective view.">
+  <title>In Common — A collective image project</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="masthead page-width">
+    <a class="wordmark" href="./" aria-label="In Common, home"><svg viewBox="0 0 32 32" width="30" height="30" fill="none" aria-hidden="true"><path d="M1 12h30v8H1z" fill="currentColor"/><path d="M12 1h8v30h-8z" fill="currentColor"/></svg><span>A collective image project</span></a>
+    <span class="masthead-note">A space we make together.</span>
+  </header>
+  <main>
+    <section class="introduction page-width" aria-labelledby="project-title">
+      <div class="title-block"><p class="eyebrow">One image. A shared space.</p><h1 id="project-title">In <em>Common.</em></h1></div>
+      <div class="intro-copy">
+        <p class="project-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        <p class="instructions">Share one photo and, if you like, a sentence.<br>Scan the printed QR code to contribute.</p>
+      </div>
+    </section>
+    <section class="collection page-width" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div class="collection-label"><h2 id="collection-title">The collection</h2><span id="image-count" class="count">0 images</span></div>
+        <p id="connection-status" class="connection-status"><span class="status-dot" aria-hidden="true"></span><span id="connection-text">Waiting for images</span></p>
+      </div>
+      <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+      <div id="gallery" class="gallery"></div>
+      <div id="empty-state" class="empty-state">
+        <div class="empty-art" aria-hidden="true"><span class="paper paper-back"></span><span class="paper paper-middle"></span><span class="paper paper-front"><svg viewBox="0 0 80 80" width="72" height="72" fill="none"><circle cx="52" cy="27" r="7" fill="currentColor"/><path d="m9 61 20-25 16 17 10-12 17 20" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></span></div>
+        <h3>The collection starts with you.</h3>
+        <p>Images will appear here as they’re shared.<br>Every contribution adds something new.</p>
+      </div>
+      <div id="error-state" class="error-state" hidden><p>The collection is taking a moment to connect.</p><button type="button" id="retry-button" class="text-button">Try again</button></div>
+      <div class="load-more-wrap"><button type="button" id="load-more" class="load-more" hidden>Show more images</button></div>
+      <noscript><p class="no-script">Please enable JavaScript to see the live image collection.</p></noscript>
+    </section>
+  </main>
+  <footer class="footer page-width"><p>A collection of individual moments.<br>A view we share.</p><p>Images are displayed without contributor names.</p></footer>
+  <dialog id="image-dialog" class="image-dialog" aria-label="Shared image"><button class="close-dialog" type="button" id="close-dialog" aria-label="Close image"><svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" stroke="currentColor" stroke-width="1.8"/></svg></button><figure><img id="dialog-image" alt=""><figcaption id="dialog-caption"></figcaption></figure></dialog>
+</body>
+</html>
