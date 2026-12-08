@@ -6,7 +6,7 @@
 
 /* SAGE PALETTE — edit these values to change the interface colours. */
 :root {
-  --paper: #DFE4D1; /* Page background */
+  --paper: #F5F7F0; /* Page background */
   --ink: #222616; /* Main text: very dark sage */
   --muted: #566038; /* Secondary text */
   --line: #98A869; /* Dividers and back paper */
